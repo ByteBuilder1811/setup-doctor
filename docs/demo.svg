@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="310" viewBox="0 0 920 310" role="img" aria-labelledby="title desc">
+  <title id="title">Setup Doctor before and after</title>
+  <desc id="desc">A demo starts with three blockers: wrong Python version, a missing required key, and a busy port. After fixing the temporary project, all three checks pass.</desc>
+  <rect x="1" y="1" width="918" height="308" rx="19" fill="#111827" stroke="#354258" stroke-width="2"/>
+  <path d="M1 59h918" stroke="#354258"/>
+  <circle cx="25" cy="30" r="4" fill="#fb7185"/><circle cx="40" cy="30" r="4" fill="#fbbf24"/><circle cx="55" cy="30" r="4" fill="#6ee7b7"/>
+  <text x="76" y="36" font-family="monospace" font-size="18" fill="#e2e8f0">python3 examples/demo.py</text>
+  <path d="M460 84v178" stroke="#354258"/>
+  <g font-family="monospace">
+    <text x="27" y="104" font-size="16" font-weight="bold" fill="#fda4af">BEFORE / BROKEN FIXTURE</text>
+    <text x="486" y="104" font-size="16" font-weight="bold" fill="#86efac">AFTER / FIXTURE CORRECTED</text>
+    <g font-size="16" fill="#e2e8f0">
+      <text x="27" y="146"><tspan fill="#fda4af">[FAIL]</tspan> Python version mismatch</text>
+      <text x="27" y="178"><tspan fill="#fda4af">[FAIL]</tspan> Required env key missing</text>
+      <text x="27" y="210"><tspan fill="#fda4af">[FAIL]</tspan> Local TCP port in use</text>
+      <text x="486" y="146"><tspan fill="#86efac">[PASS]</tspan> Python version matches</text>
+      <text x="486" y="178"><tspan fill="#86efac">[PASS]</tspan> Required key present</text>
+      <text x="486" y="210"><tspan fill="#86efac">[PASS]</tspan> Local TCP port free</text>
+    </g>
+    <text x="27" y="264" font-size="16" fill="#cbd5e1">3 blockers</text>
+    <text x="486" y="264" font-size="16" fill="#cbd5e1">3 passed · 0 blockers</text>
+  </g>
+</svg>

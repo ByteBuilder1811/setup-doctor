@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "setup-doctor"
+version = "1.0.1"
+description = "Read-only preflight diagnostics for local Python and Node repositories"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+setup-doctor = "setup_doctor.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["setup_doctor*"]
